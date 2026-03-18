@@ -1,0 +1,26 @@
+{
+  "info": {
+    "name": "Teste ",
+    "_postman_id": "12345",
+    "description": "Testes de API ",
+    
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+
+  "item": [
+    {
+      "name": "Login ",
+
+      "request": {
+        "method": "POST",
+        "url": {
+          "raw": "https://api.exemplo.com/login",
+          "protocol": "https",
+          "host": ["api", "exemplo", "com"],
+          "path": ["login"]
+        }
+      }
+
+    }
+  ]
+}
